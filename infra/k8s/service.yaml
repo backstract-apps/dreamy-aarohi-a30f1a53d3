@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dreamy-aarohi-a30f1a53d3-srv
+spec:
+  selector:
+    app: dreamy-aarohi-a30f1a53d3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
